@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roomba Rampage — Support</title>
+  <meta name="description" content="Official support and FAQ page for Roomba Rampage, a low-poly 3D action roguelite arena game for iPhone and iPad.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    :root {
+      --tlo: #131b2b;
+      --karta: #1b263b;
+      --karta-jasna: #22304a;
+      --obrys: #2e4061;
+      --tekst: #f1f5f9;
+      --tekst-muted: #b3c0d4;
+      --zloto: #f5b700;
+      --cyjan: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1d2b45 0%, var(--tlo) 58%);
+      color: var(--tekst);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--cyjan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .kontener {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+
+    .powrot {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-weight: 600;
+      color: var(--cyjan);
+    }
+
+    .naglowek {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--karta);
+      border: 2px solid var(--obrys);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+    }
+
+    .ikona {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      flex-shrink: 0;
+      border: 2px solid var(--zloto);
+    }
+
+    .tytul {
+      margin: 0;
+      font-size: 2rem;
+      line-height: 1.15;
+      color: var(--zloto);
+      letter-spacing: 0.01em;
+    }
+
+    .podtytul {
+      margin: 6px 0 0;
+      color: var(--tekst-muted);
+      font-size: 1rem;
+    }
+
+    .sekcja {
+      margin-top: 24px;
+      background: var(--karta);
+      border: 1px solid var(--obrys);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .sekcja h2 {
+      margin: 0 0 14px;
+      font-size: 1.3rem;
+      color: var(--cyjan);
+    }
+
+    .przycisk {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      background: var(--zloto);
+      color: #131b2b;
+      font-weight: 700;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+
+    .przycisk:hover {
+      text-decoration: none;
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .podpowiedz {
+      margin: 12px 0 0;
+      font-size: 0.95rem;
+      color: var(--tekst-muted);
+    }
+
+    .faq-lista {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-karta {
+      background: var(--karta-jasna);
+      border: 1px solid var(--obrys);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .faq-karta h3 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+      color: var(--tekst);
+    }
+
+    .faq-karta p {
+      margin: 0;
+      color: var(--tekst-muted);
+      font-size: 0.95rem;
+    }
+
+    .stopka {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--obrys);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: var(--tekst-muted);
+      font-size: 0.92rem;
+    }
+
+    .linki-stopki {
+      display: flex;
+      gap: 18px;
+    }
+
+    @media (max-width: 600px) {
+      .naglowek {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .tytul {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="kontener">
+    <a class="powrot" href="../index.html">&larr; All Games (Divad Studio)</a>
+
+    <header class="naglowek">
+      <img class="ikona" src="icon.png" alt="Roomba Rampage app icon" width="84" height="84">
+      <div>
+        <h1 class="tytul">Roomba Rampage</h1>
+        <p class="podtytul">Low-poly 3D action roguelite arena game for iPhone and iPad.</p>
+      </div>
+    </header>
+
+    <section class="sekcja" id="support">
+      <h2>Support &amp; Contact</h2>
+      <p>
+        Need help with the game, want to report a bug, or have feedback? Send us an email and we will get back to you as soon as possible.
+      </p>
+      <a class="przycisk" href="mailto:divad.studio@icloud.com?subject=Roomba%20Rampage%20Support">
+        Email Support: divad.studio@icloud.com
+      </a>
+      <p class="podpowiedz">
+        To help us troubleshoot faster, please include your device model (e.g., iPhone 15 / iPad Air), iOS version, and a brief description of the issue.
+      </p>
+    </section>
+
+    <section class="sekcja" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-lista">
+        <article class="faq-karta">
+          <h3>Where is my game progress saved?</h3>
+          <p>
+            Your progress, unlocked robots, rooms, upgrades, and settings are stored locally on your device. No account is required. Please note that deleting the app will remove your local save data.
+          </p>
+        </article>
+
+        <article class="faq-karta">
+          <h3>How do I change my ad privacy settings?</h3>
+          <p>
+            You can update or withdraw your advertising consent at any time inside the game via
+            <strong>Settings / Pause Menu &rarr; Privacy Options</strong> (where applicable by region, such as the EEA, UK, or Switzerland).
+            You can also manage app tracking permissions on iOS via
+            <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>.
+          </p>
+        </article>
+
+        <article class="faq-karta">
+          <h3>Does Roomba Rampage have in-app purchases?</h3>
+          <p>
+            No. Roomba Rampage is 100% free-to-play with no in-app purchases. The game is supported by interstitial and optional rewarded ads delivered through Google AdMob.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="stopka">
+      <span>&copy; 2026 Dawid Krawczyk. All rights reserved.</span>
+      <nav class="linki-stopki" aria-label="Legal and support links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="../index.html">All Games</a>
+        <a href="mailto:divad.studio@icloud.com">Contact</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
